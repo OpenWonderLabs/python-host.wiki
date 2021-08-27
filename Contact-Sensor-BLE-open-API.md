@@ -1,1 +1,0 @@
-# Contact Sensor Broadcast Message
