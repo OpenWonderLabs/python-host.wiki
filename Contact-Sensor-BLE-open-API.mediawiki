@@ -1,6 +1,6 @@
 ===Contact Sensor Broadcast Message===
 
-*The following table is the Service Data of Scan_RSP.
+*The following table is the Service Data of SCAN_RSP.
 
 {| class="wikitable"
 | rowspan="2" |Byte: 0
