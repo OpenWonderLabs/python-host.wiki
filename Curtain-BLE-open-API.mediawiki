@@ -180,7 +180,7 @@ bit1:0-motion status, 0-static, 1-open window, 2-close window
 |Number of timers
 |}
 
-[[https://switchbot-open-api.s3.amazonaws.com/Curtain+BLE+open+api/5702.png]]
+[[https://switchbot-open-api.s3.amazonaws.com/Curtain+BLE+open+api/5702_1.png]]
 
 ==0x0F extended command==
 ==='''0x45 Curtain setting command'''===
