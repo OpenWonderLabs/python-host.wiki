@@ -1,1 +1,0 @@
-# Curtain Broadcast Message
