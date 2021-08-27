@@ -1,7 +1,7 @@
 ===Motion Sensor Broadcast Message===
 The following table is the Service Data of SCAN_RSP.
 {| class="wikitable"
-| rowspan="2" |yte: 0
+| rowspan="2" |Byte: 0
 | rowspan="2" |Enctype
 Device type
 |Bit[7]:NC
