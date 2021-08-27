@@ -1,6 +1,6 @@
 ==Broadcast package==
 
-*The following table is the Service Data of SCAN_RSP
+*The following table is the Service Data of SCAN_RSP.
 
 {| class="wikitable"
 | colspan="3" |Service data
