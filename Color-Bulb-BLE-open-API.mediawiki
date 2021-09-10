@@ -131,13 +131,13 @@ The following table is the Manufacture Data of ADV_IND.
 |Depends on Command
 |}
 ==='''0x0F Expansion command'''===
-====0x570f4701 set the status and color of the Bulb====
+====0x570F4701 set the status and color of the Bulb====
 
 *
 
 {| class="wikitable"
-|+REQ  Packet payload
-!REQ Packet
+|+
+!REQ Packet Payload
 !Turn On Bulb
 !Turn Off Bulb
 !TOGGLE
@@ -260,7 +260,7 @@ other  preset idx
 *Set Bulb into a blue 50% brightness              REQ       0x570f470112320000ff         RESP       0x0180320000FF0000FFFF02
 *Adjust the brightness of Bulb                        REQ       0x570f47011420                    RESP       0x0180200000FF0000FFFF02
 
-====0x570f4801 read the status of Bulb====
+====0x570F4801 read the status of Bulb====
 The payload length of the request packet is 0.
 
 The response will return the current Bulb status.
