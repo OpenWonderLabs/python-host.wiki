@@ -3,22 +3,22 @@
 !Device Type
 |-
 |Bot
-|H (0x48)
+|H(0x48)
 |-
 |Meter
-|T (0x54)
+|T(0x54)
 |-
 |Humidifier
-|e（0x65）
+|e(0x65)
 |-
 |Curtain
-|c (0x63)
+|c(0x63)
 |-
 |Motion Sensor
-|s (0x73)
+|s(0x73)
 |-
 |Contact Sensor
-|d (0x64)
+|d(0x64)
 |-
 |Color Bulb
 |u(0x75)
@@ -27,13 +27,13 @@
 |r(0x72)
 |-
 |Smart Lock
-|o (0x6F)
+|o(0x6F)
 |-
 |Plug Mini
-|g (0x67)
+|g(0x67)
 |-
 |Meter Plus
-|i（0x69）
+|i(0x69)
 |}
 
 The device type is in the service data of SCAN_RSP.
