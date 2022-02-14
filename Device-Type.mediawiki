@@ -1,5 +1,3 @@
-The device type is in the service data of SCAN_RSP.
-
 {| class="wikitable"
 !Product
 !Device Type
