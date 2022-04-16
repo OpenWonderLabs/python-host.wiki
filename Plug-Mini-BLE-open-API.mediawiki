@@ -119,7 +119,8 @@ byte 18[0-7]  Power LSB
 |}
 ==='''0x0F Expansion command'''===
 
-==== 0x570f5001 set the status if the Plug Mini [<nowiki/>[[Plug Mini(BLE,开放版)&veaction=edit&section=4|编辑]] | [[Plug Mini(BLE,开放版)&action=edit&section=4|编辑源代码]]] ====
+====0x570f5001 set the status if the Plug Mini====
+
 {| class="wikitable"
 |+REQ Packet payload
 !REQ Packet
@@ -155,12 +156,12 @@ byte 18[0-7]  Power LSB
 |}
 '''Example:'''
 
-* Turn On Plug Mini REQ   0x570f50010180 RESP 0x0180
-* Turn Off Plug Mini REQ   0x570f50010100 RESP 0x0100
+*Turn On Plug Mini REQ   0x570f50010180 RESP 0x0180
+*Turn Off Plug Mini REQ   0x570f50010100 RESP 0x0100
 
 
+====0x570f5101 read the status of Plug Mini====
 
-==== 0x570f5101 read the status of Plug Mini [<nowiki/>[[Plug Mini(BLE,开放版)&veaction=edit&section=5|编辑]] | [[Plug Mini(BLE,开放版)&action=edit&section=5|编辑源代码]]] ====
 The payload length of the request packet is 0.
 
 The response will return the current Plug Mini status.
@@ -176,4 +177,4 @@ The response will return the current Plug Mini status.
 |}
 '''Example:'''
 
-* Send 0x570f5101 query Plug Mini status RESP 0180
+*Send 0x570f5101 query Plug Mini status RESP 0180
