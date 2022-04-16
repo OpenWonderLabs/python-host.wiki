@@ -119,7 +119,7 @@ byte 18[0-7]  Power LSB
 |}
 ==='''0x0F Expansion command'''===
 
-====0x570f5001 set the status if the Plug Mini====
+====0x570f5001 set state====
 
 {| class="wikitable"
 |+REQ Packet payload
@@ -160,7 +160,7 @@ byte 18[0-7]  Power LSB
 *Turn Off Plug Mini REQ   0x570f50010100 RESP 0x0100
 
 
-====0x570f5101 read the status of Plug Mini====
+====0x570f5101 read state====
 
 The payload length of the request packet is 0.
 
